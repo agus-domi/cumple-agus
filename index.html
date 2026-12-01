@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cumple de Agus 🎂 — Jueves 3 y Viernes 4</title>
+<meta property="og:title" content="Estás invitado al cumple de Agus 🎮">
+<meta property="og:description" content="Nivel 1: choripanes en casa (jueves 3). Nivel 2: salimos a 495 (viernes 4).">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1b1035; --panel:#2c1a5c; --deep:#120a26;
+  --cream:#fff8e7; --yellow:#ffd23f; --red:#ff4d6d; --green:#5eff7a; --blue:#4cc9f0;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+body{
+  background:var(--bg);
+  background-image:linear-gradient(rgba(255,255,255,.035) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.035) 2px,transparent 2px);
+  background-size:32px 32px;
+  color:var(--cream);font-family:'VT323',monospace;font-size:24px;line-height:1.25;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  image-rendering:pixelated;
+}
+.px{font-family:'Press Start 2P',monospace;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:4px solid var(--green);outline-offset:4px}
+/* marco pixelado */
+.box{--c:var(--cream);background:var(--panel);box-shadow:0 -4px 0 0 var(--c),0 4px 0 0 var(--c),-4px 0 0 0 var(--c),4px 0 0 0 var(--c);margin:4px}
+
+/* título */
+.hero{text-align:center;padding:48px 0 36px}
+.cake{width:112px;height:112px;margin:0 auto 24px;display:block;image-rendering:pixelated}
+.flame{animation:flick .8s steps(1) infinite}
+@keyframes flick{50%{transform:translateY(1px);fill:var(--red)}}
+h1{font-size:clamp(26px,8vw,52px);color:var(--yellow);text-shadow:4px 4px 0 var(--red);margin-bottom:20px}
+.sub{font-size:clamp(11px,3vw,16px);color:var(--blue);margin-bottom:28px}
+.lead{max-width:26em;margin:0 auto 32px;font-size:28px;color:#e6dcff}
+.start{display:inline-block;font-size:clamp(14px,4vw,20px);color:var(--bg);background:var(--yellow);border:0;padding:18px 24px;cursor:pointer;text-decoration:none;
+  box-shadow:0 6px 0 0 #b8860b,0 -4px 0 0 #fff,-4px 0 0 0 #fff,4px 0 0 0 #fff}
+.start:active{transform:translateY(4px);box-shadow:0 2px 0 0 #b8860b,0 -4px 0 0 #fff,-4px 0 0 0 #fff,4px 0 0 0 #fff}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* HUD */
+.hud{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:16px;text-align:center;--c:var(--blue)}
+.hud b{display:block;font-family:'Press Start 2P',monospace;font-size:clamp(16px,5vw,28px);color:var(--green)}
+.hud span{font-size:20px;color:var(--cream)}
+.hudnote{text-align:center;margin:14px 0 0;color:#c9bdf0}
+
+section{padding:40px 0}
+h2{font-size:clamp(14px,4vw,20px);color:var(--green);margin-bottom:24px}
+
+/* niveles */
+.lvl{padding:22px;margin-bottom:28px}
+.lvl.a{--c:var(--yellow)} .lvl.b{--c:var(--red)}
+.lvl .tag{font-size:12px;display:inline-block;padding:8px 10px;color:var(--bg);margin-bottom:16px}
+.a .tag{background:var(--yellow)} .b .tag{background:var(--red);color:#fff}
+.lvl h3{font-size:clamp(14px,4vw,18px);margin-bottom:14px;line-height:1.6}
+.lvl p{font-size:26px}
+.lvl ul{list-style:none;padding:0;margin-top:12px}
+.lvl li{font-size:26px}
+.lvl li::before{content:"▸ ";color:var(--green)}
+.where{margin-top:16px;background:var(--deep);padding:10px 14px;color:var(--blue);font-size:26px}
+
+/* formulario */
+form{padding:24px;display:grid;gap:22px;--c:var(--green)}
+label,legend{font-family:'Press Start 2P',monospace;font-size:12px;line-height:1.6;color:var(--yellow)}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:26px;color:var(--cream);background:var(--deep);border:4px solid var(--cream);padding:8px 12px;margin-top:10px;border-radius:0}
+input[type=text]:focus,select:focus,textarea:focus{border-color:var(--green);outline:none}
+select option{background:var(--deep)}
+fieldset{border:0;padding:0;display:grid;gap:10px}
+legend{margin-bottom:8px}
+.chk{display:flex;gap:14px;align-items:center;font-family:'VT323',monospace;font-size:26px;color:var(--cream);padding:10px 12px;border:4px solid #5b4a99;background:var(--deep);cursor:pointer}
+.chk input{appearance:none;width:26px;height:26px;border:4px solid var(--cream);background:var(--deep);margin:0;flex:none;cursor:pointer}
+.chk input:checked{background:var(--green);box-shadow:inset 0 0 0 4px var(--deep)}
+.chk:has(input:checked){border-color:var(--green)}
+.err{color:var(--red);min-height:1.2em;font-size:24px}
+form button{font-family:'Press Start 2P',monospace;font-size:14px;line-height:1.6;color:var(--bg);background:var(--green);border:0;padding:18px;cursor:pointer;box-shadow:0 6px 0 0 #1f9d3a}
+form button:active{transform:translateY(4px);box-shadow:0 2px 0 0 #1f9d3a}
+footer{text-align:center;padding:16px 0 56px;color:#9d90cf;font-size:22px}
+
+@media (prefers-reduced-motion:reduce){.flame,.blink{animation:none}.start:active,form button:active{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <svg class="cake" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+    <rect class="flame" x="7" y="1" width="2" height="2" fill="#ffd23f"/>
+    <rect x="7" y="3" width="2" height="3" fill="#fff8e7"/>
+    <rect x="2" y="6" width="12" height="2" fill="#ff7ab6"/>
+    <rect x="2" y="8" width="12" height="4" fill="#c97b3f"/>
+    <rect x="4" y="9" width="1" height="1" fill="#ffd23f"/><rect x="8" y="10" width="1" height="1" fill="#4cc9f0"/><rect x="11" y="9" width="1" height="1" fill="#5eff7a"/>
+    <rect x="1" y="12" width="14" height="2" fill="#9d90cf"/>
+  </svg>
+  <p class="px sub">¡La makina cumple años!</p>
+  <h1 class="px">Cumple de <span id="name"></span><br><span id="age"></span> Añitos</h1>
+  <p class="lead">No me alcanzan los días para festejar mi cumple asi que tuve que elegir solo dos. Elegí a cuál venís y confirmame abajo para saber cuánta comida comprar.</p>
+  <a class="start px" href="#rsvp"><span class="blink">▶</span> Start</a>
+</header>
+
+<div class="box hud" id="count" role="timer" aria-label="Cuenta regresiva para el miercoles 2"></div>
+<p class="hudnote">Falta esto para mi cumpleañitos</p>
+
+<section>
+  <h2 class="px">Selecciona los días que te sumas a mi festejo</h2>
+
+  <article class="box lvl a">
+    <span class="tag px">Jueves 03</span>
+    <h3 class="px">Choripanes en casa</h3>
+    <p>Chori, hamburguesas para quien no come chorizo y mucha musica y risas.</p>
+    <ul>
+      <li>Llegá entre las 20:00 y las 21:00</li>
+      <li>Choripan o Hamburguesa</li>
+    </ul>
+    <p class="where" id="addr"></p>
+  </article>
+
+  <article class="box lvl b">
+    <span class="tag px">Viernes 04</span>
+    <h3 class="px">Bailamos en 495</h3>
+    <p>Conseguí lista de cumpleaños. Gracias Danna!</p>
+    <ul>
+      <li>495, Río Cuarto</li>
+      <li>Gratis hasta las 02:00</li>
+      <li>Avisame que vas y te sumo a la lista</li>
+    </ul>
+  </article>
+</section>
+
+<section id="rsvp">
+  <h2 class="px">Acompañame a festejar</h2>
+  <form class="box" id="f" novalidate>
+    <div>
+      <label for="who">Tu nombre</label>
+      <input type="text" id="who" autocomplete="name" placeholder="Como te anoto en la lista">
+    </div>
+    <fieldset>
+      <legend>¿Qué día vas?</legend>
+      <label class="chk"><input type="checkbox" name="ev" value="jueves 3 (choripanes)"> Jueves, choripanes</label>
+      <label class="chk"><input type="checkbox" name="ev" value="viernes 4 (495)"> Viernes, 495</label>
+    </fieldset>
+    <div>
+      <label for="food">Para el jueves, ¿qué comés?</label>
+      <select id="food">
+        <option>Choripán</option>
+        <option>Hamburguesa</option>
+        <option>Voy solo al viernes</option>
+      </select>
+    </div>
+    <div>
+      <label for="note">¿Algo para avisar? (opcional)</label>
+      <textarea id="note" rows="2" placeholder="Llevo algo, llego tarde, sumo a alguien..."></textarea>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+    <button type="submit">▶ Confirmar por WhatsApp</button>
+  </form>
+</section>
+
+<footer>Los espero a todos! Con mucho amor, Agus!</footer>
+</div>
+
+<script>
+/* ====== EDITÁ ESTO ====== */
+const CONFIG = {
+  name: "Agus",
+  age: 19,
+  whatsapp: "5493585171610",
+  address: "Mi casa: Uruguay 219, Río Cuarto",
+  wednesday: "2026-12-02T00:00:00-03:00"
+};
+/* ======================== */
+
+document.getElementById('name').textContent = CONFIG.name;
+document.getElementById('age').textContent = CONFIG.age;
+document.getElementById('addr').textContent = CONFIG.address;
+document.title = "Cumple de " + CONFIG.name + " 🎂";
+
+// Cuenta regresiva
+const cnt = document.getElementById('count');
+const target = new Date(CONFIG.wednesday).getTime();
+function upd(){
+  let d = target - Date.now();
+  if (d <= 0){ cnt.innerHTML = '<div style="grid-column:1/-1"><b>¡Ya empezó!</b></div>'; return; }
+  const days = Math.floor(d/864e5); d %= 864e5;
+  const h = Math.floor(d/36e5); d %= 36e5;
+  const m = Math.floor(d/6e4), s = Math.floor(d%6e4/1e3);
+  const cell = (n,l) => `<div><b>${String(n).padStart(2,'0')}</b><span>${l}</span></div>`;
+  cnt.innerHTML = cell(days,'días') + cell(h,'horas') + cell(m,'min') + cell(s,'seg');
+}
+upd(); setInterval(upd, 1000);
+
+// Confirmación por WhatsApp
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const who = document.getElementById('who').value.trim();
+  const evs = [...document.querySelectorAll('input[name=ev]:checked')].map(x => x.value);
+  const food = document.getElementById('food').value;
+  const note = document.getElementById('note').value.trim();
+  const err = document.getElementById('err');
+  if (!who){ err.textContent = 'Escribí tu nombre para anotarte.'; return; }
+  if (!evs.length){ err.textContent = 'Elegí al menos un nivel.'; return; }
+  err.textContent = '';
+  let msg = `¡Hola ${CONFIG.name}! Soy ${who} y confirmo para: ${evs.join(' y ')}.`;
+  if (evs.some(x => x.startsWith('jueves'))) msg += ` Comida: ${food}.`;
+  if (note) msg += ` ${note}`;
+  const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+  err.innerHTML = `Si no se abrió WhatsApp, <a href="${url}" target="_blank" rel="noopener" style="color:var(--green)">tocá acá</a>.`;
+  // En celulares y navegadores internos, abrir en la misma pestaña es lo más confiable
+  window.location.href = url;
+});
+
+// Botón Start: scroll al formulario
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelector('.start').addEventListener('click', e => {
+  e.preventDefault();
+  document.getElementById('rsvp').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+});
+</script>
+</body>
+</html>
