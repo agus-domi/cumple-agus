@@ -119,10 +119,10 @@ footer{text-align:center;padding:16px 0 56px;color:#9d90cf;font-size:22px}
   <article class="box lvl a">
     <span class="tag px">Jueves 03</span>
     <h3 class="px">Choripanes en casa</h3>
-    <p>Chori, hamburguesas para quien no come chorizo y mucha musica y risas.</p>
+    <p>Choris y mucha musica y risas.</p>
     <ul>
-      <li>Podes venir a partir de las 20:00hs</li>
-      <li>Choripan o Hamburguesa</li>
+      <li>Podes venir a partir de las 20:30hs</li>
+      <li>Ganas de disfrutar y compartir</li>
     </ul>
     <p class="where" id="addr"></p>
   </article>
@@ -151,14 +151,6 @@ footer{text-align:center;padding:16px 0 56px;color:#9d90cf;font-size:22px}
       <label class="chk"><input type="checkbox" name="ev" value="jueves 3 (choripanes)"> Jueves, choripanes</label>
       <label class="chk"><input type="checkbox" name="ev" value="viernes 4 (495)"> Viernes, 495</label>
     </fieldset>
-    <div>
-      <label for="food">Para el jueves, ¿qué comés?</label>
-      <select id="food">
-        <option>Choripán</option>
-        <option>Hamburguesa</option>
-        <option>Voy solo al viernes</option>
-      </select>
-    </div>
     <div>
       <label for="note">¿Algo para avisar? (opcional)</label>
       <textarea id="note" rows="2" placeholder="Llevo algo, llego tarde, sumo a alguien..."></textarea>
@@ -206,14 +198,12 @@ document.getElementById('f').addEventListener('submit', e => {
   e.preventDefault();
   const who = document.getElementById('who').value.trim();
   const evs = [...document.querySelectorAll('input[name=ev]:checked')].map(x => x.value);
-  const food = document.getElementById('food').value;
   const note = document.getElementById('note').value.trim();
   const err = document.getElementById('err');
   if (!who){ err.textContent = 'Escribí tu nombre para anotarte.'; return; }
-  if (!evs.length){ err.textContent = 'Elegí al menos un nivel.'; return; }
+  if (!evs.length){ err.textContent = 'Elegí al menos un día.'; return; }
   err.textContent = '';
   let msg = `¡Hola ${CONFIG.name}! Soy ${who} y confirmo para: ${evs.join(' y ')}.`;
-  if (evs.some(x => x.startsWith('jueves'))) msg += ` Comida: ${food}.`;
   if (note) msg += ` ${note}`;
   const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
   err.innerHTML = `Si no se abrió WhatsApp, <a href="${url}" target="_blank" rel="noopener" style="color:var(--green)">tocá acá</a>.`;
